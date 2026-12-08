@@ -3,14 +3,14 @@ import PackageDescription
 
 let package = Package(
     name: "CappitolianHttpLocalServerSwifter",
-    platforms: [.iOS(.v15)],
+    platforms: [.iOS(.v16)],
     products: [
         .library(
             name: "CappitolianHttpLocalServerSwifter",
             targets: ["HttpLocalServerSwifterPlugin"])
     ],
     dependencies: [
-        .package(url: "https://github.com/ionic-team/capacitor-swift-pm.git", from: "8.0.0"),
+        .package(url: "https://github.com/ionic-team/capacitor-swift-pm.git", from: "9.0.0"),
         .package(url: "https://github.com/httpswift/swifter.git", from: "1.5.0")
     ],
     targets: [
